@@ -1,0 +1,52 @@
+yarn test (chỉ giữ tên ca và tổng số; phần báo cáo gas đã lược)
+      ✔ Should deploy with correct initial state
+      ✔ Should allow adding collateral
+      ✔ Should emit CollateralAdded event
+      ✔ Should allow withdrawing collateral when no debt
+      ✔ Should prevent withdrawing more than deposited
+      ✔ Should allow borrowing when sufficiently collateralized
+      ✔ Should prevent borrowing when insufficiently collateralized
+      ✔ Should emit DebtSharesMinted event
+      ✔ Should allow repaying borrowed amount
+      ✔ Should allow repaying less than full borrowed amount
+      ✔ Should allow repaying more than borrowed
+      ✔ Should emit DebtSharesBurned event
+      ✔ Should allow liquidation when position is unsafe
+      ✔ Should prevent liquidation of safe positions
+      ✔ Should emit appropriate events on liquidation
+      ✔ Should allow rate controller to set borrow rate
+      ✔ Should emit BorrowRateUpdated event when rate changes
+      ✔ Should prevent non-rate controller from setting borrow rate
+      ✔ Should prevent setting borrow rate below savings rate
+      ✔ Should allow setting borrow rate equal to savings rate
+      ✔ Should allow setting borrow rate above savings rate
+      ✔ Should not accrue interest with zero borrow rate
+      ✔ Should accrue interest correctly over time
+      ✔ Should accrue interest proportionally over partial time periods
+      ✔ Should handle multiple interest accrual periods
+      ✔ Should allow rate controller to set savings rate
+      ✔ Should emit SavingsRateUpdated event when rate changes
+      ✔ Should prevent non-rate controller from setting savings rate
+      ✔ Should prevent setting savings rate above borrow rate
+      ✔ Should allow setting savings rate equal to borrow rate
+      ✔ Should prevent setting borrow rate below savings rate
+      ✔ Should allow staking MyUSD tokens
+      ✔ Should emit Staked event
+      ✔ Should prevent staking zero amount
+      ✔ Should prevent staking without sufficient balance
+      ✔ Should prevent staking without sufficient allowance
+      ✔ Should handle multiple stakes from same user
+      ✔ Should allow withdrawing staked tokens
+      ✔ Should emit Withdrawn event
+      ✔ Should prevent withdrawal with no balance
+      ✔ Should handle withdrawal after partial time with no interest
+      ✔ Should not accrue interest with zero savings rate
+      ✔ Should accrue interest correctly over time
+      ✔ Should accrue interest proportionally over partial time periods
+      ✔ Should handle multiple interest accrual periods
+    ✔ pool oracle: a healthy position is liquidated for profit in one transaction (68ms)
+    ✔ safe oracle: the same attack reverts, even with ten times the ETH
+    ✔ safe oracle: one bad feed does not move the median
+    ✔ safe oracle: a real price fall still makes the position liquidatable
+    ✔ safe oracle: stale prices are refused, so borrowing and liquidation stop (49ms)
+  50 passing (5s)

@@ -1,0 +1,13 @@
+$ timeout 80 yarn verify --network sepolia sourcify
+(cwd: challenge-3-dice-game)
+
+ℹ️  Using shared Etherscan API key (rate-limited). Set your own ETHERSCAN_API_KEY in .env for production.
+
+SyntaxError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+verifying DiceGame (0xb7f699320bf49e6329857d9d16b9e0a5436e394f on chain 11155111) ...
+SyntaxError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+SyntaxError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+verifying RiggedRoll (0x3dae356a7437589d92b6f96613ceeba613591cd8 on chain 11155111) ...
+SyntaxError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+
+[exit 0]

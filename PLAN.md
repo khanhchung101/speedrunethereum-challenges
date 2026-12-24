@@ -159,3 +159,72 @@ Danh sách việc ở phần trên, nhật ký nối tiếp ở phần dưới. 
 - Command: `timeout 60 yarn workspace @se-2/hardhat exec hardhat deploy --skip-prompts` in `challenge-3-dice-game`
 - Result: exit 0 after 2s
 - Evidence: `evidence/C3-T02-1224-175956.log`
+
+### Step 0016 | P-T02 | DONE | Repo private
+
+- Time: 2026-12-24T18:00:29+07:00
+- Summary: Đã push main lên github.com/khanhchung101/speedrunethereum-challenges (private)
+
+### Step 0017 | C3-T04 | DONE | Verify RiggedRoll trên Sourcify
+
+- Time: 2026-12-24T18:00:36+07:00
+- Command: `timeout 80 yarn verify --network sepolia sourcify` in `challenge-3-dice-game`
+- Result: exit 0 after 6s
+- Evidence: `evidence/C3-T04-1224-180036.log`
+
+### Step 0018 | C3-T04 | FAILED | Đính chính Step 0017
+
+- Time: 2026-12-24T18:00:54+07:00
+- Summary: rocketh-verify trả exit 0 nhưng API Sourcify cũ trả HTML nên không verify được gì; Sourcify vẫn báo match null. Từ giờ kết quả verify phải kiểm tra bằng API, không dựa vào exit code
+
+### Step 0019 | C3-T04 | DONE | Gửi verify lên Etherscan
+
+- Time: 2026-12-24T18:01:24+07:00
+- Command: `timeout 90 yarn verify --network sepolia etherscan` in `challenge-3-dice-game`
+- Result: exit 0 after 4s
+- Evidence: `evidence/C3-T04-1224-180124.log`
+
+### Step 0020 | C3-T04 | NOTE | Xác nhận verify
+
+- Time: 2026-12-24T18:02:52+07:00
+- Summary: API getsourcecode của Etherscan trả mã nguồn cho cả DiceGame và RiggedRoll trên Sepolia
+
+### Step 0021 | C3-T03 | DONE | Đã deploy từ 14/10/2026
+
+- Time: 2026-12-24T18:02:52+07:00
+- Summary: DiceGame 0xb7f699320bf49e6329857d9d16b9e0a5436e394f, RiggedRoll 0x3dae356a7437589d92b6f96613ceeba613591cd8; đã kiểm tra owner() và số dư qua RPC
+
+### Step 0022 | C3-T05 | DONE | Web còn hoạt động
+
+- Time: 2026-12-24T18:02:52+07:00
+- Summary: https://blockchain-challenge3-dice-game.vercel.app trả HTTP 200 ngày 24/12/2026
+
+### Step 0023 | P-T03 | BLOCKED | Chờ nạp Sepolia ETH
+
+- Time: 2026-12-24T18:02:52+07:00
+- Summary: Ví testnet 0xbbc38609EC3F9e6495De18B4aAdD78dE26dCB70E số dư 0; mọi deploy Sepolia phụ thuộc bước này
+- Next: Người dùng nạp ETH từ faucet
+
+### Step 0024 | G-T01 | DONE | Demo tấn công oracle và SafeOracle
+
+- Time: 2026-12-24T18:10:08+07:00
+- Summary: 50/50 test đạt (45 gốc, 5 mở rộng). Lời 4,272 ETH với oracle gốc, bị hoàn tác với SafeOracle. Hợp đồng gốc không đổi.
+- Evidence: evidence/G-T01-demo.log, evidence/G-T01-test.log
+
+### Step 0025 | G-T02 | DONE | Báo cáo v3
+
+- Time: 2026-12-24T18:10:08+07:00
+- Summary: 18 trang, thêm mục 4.6 và Bảng 7-8, thay số tính toán bằng số đo. v2 giữ nguyên. Trang bìa còn chờ danh sách thành viên.
+- Next: Người dùng xác nhận thành viên và duyệt v3, sau đó xuất PDF
+
+### Step 0026 | G-T03 | NOTE | Tải source lên Drive nhóm
+
+- Time: 2026-12-24T18:10:08+07:00
+- Summary: Đã tải lab03-stablecoin-source.zip (có HUONG_DAN_DEMO.md) và v3. Chưa có PDF cuối vì trang bìa chưa đủ tên.
+- Next: Xuất PDF sau khi điền trang bìa
+
+### Step 0027 | P-T03 | BLOCKED | Kiểm tra lại ví testnet
+
+- Time: 2026-12-24T18:10:08+07:00
+- Summary: Số dư vẫn bằng 0. Đã có scripts/sepolia.sh để deploy, verify và kiểm tra API ngay khi có tiền.
+- Next: Nạp 0,05 Sepolia ETH vào 0xbbc38609EC3F9e6495De18B4aAdD78dE26dCB70E

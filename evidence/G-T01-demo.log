@@ -1,0 +1,22 @@
+
+
+=== 1. Oracle gốc: giá lấy từ pool ETH/MyUSD ===
+Pool: 1.000 ETH và 2.000.000 MyUSD. Giá ETH: 1,998.00 MyUSD
+Nạn nhân: 48 ETH, nợ 60.000 MyUSD, tỷ lệ 159%, an toàn
+
+Bước 1. Bán 32.296 ETH vào pool: giá ETH còn 1,875.00 MyUSD, tỷ lệ của nạn nhân còn 149%
+Bước 2. Nhận 62,570.64 MyUSD, trả nợ thay 60.000 và lấy 35.200 ETH thế chấp
+Bước 3. Bán MyUSD còn dư, nhận 1.368 ETH
+=> Kẻ tấn công lời 4.272 ETH trong một giao dịch (182733 gas)
+=> Nạn nhân còn 12.800 ETH thế chấp
+
+=== 2. SafeOracle: trung vị 3 nguồn ETH/USD độc lập, có kiểm tra độ cũ ===
+Sau cùng lệnh bán: giá trên pool 1,875.00, giá engine dùng 2,000.00, tỷ lệ của nạn nhân 160%
+=> Tấn công bị hoàn tác: Engine__NotLiquidatable
+
+=== 3. Vốn cần để hạ một vị thế nợ 60.000 MyUSD, theo độ sâu pool ===
+Pool (ETH) | Tỷ lệ ban đầu | ETH cần bán | % dự trữ | Lời khi tấn công (ETH)
+     1,000 |          159% |       32.30 |    3.22% | 4.272
+     1,000 |          199% |      154.20 |   15.42% | 13.072
+     5,000 |          159% |      163.48 |    3.26% | 5.019
+10,000,000 |          159% |  327,955.48 |    3.27% | 5.200

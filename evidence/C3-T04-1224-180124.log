@@ -1,0 +1,7 @@
+$ timeout 90 yarn verify --network sepolia etherscan
+(cwd: challenge-3-dice-game)
+
+already verified: DiceGame (0xb7f699320bf49e6329857d9d16b9e0a5436e394f), skipping.
+already verified: RiggedRoll (0x3dae356a7437589d92b6f96613ceeba613591cd8), skipping.
+
+[exit 0]
