@@ -1,0 +1,6 @@
+---
+description: Append-only Dice Game challenge trace rules (all checkpoints)
+globs: "**/*"
+alwaysApply: true
+---
+Read `AGENTS.md`, `PLAN.md`, `.agents/skills/dice-game-checkpoint-tracer/SKILL.md`. Append global Step IDs with `python3 scripts/trace.py record`; no rewriting existing PLAN.md. Keep `DiceGame.sol` unchanged. Record observed test failures, fixes and evidence. Mark unverified external deployments as BLOCKED. Never log secrets.

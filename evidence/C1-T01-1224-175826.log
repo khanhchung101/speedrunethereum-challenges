@@ -1,0 +1,79 @@
+$ timeout 200 yarn test
+(cwd: challenge-1-crowdfunding)
+
+No contracts to compile
+
+Running Solidity tests
+
+
+Running Mocha tests
+
+
+  CrowdFund extra: failed round stays refundable
+    ✔ rejects contributions after the deadline, by function call and by plain transfer (299ms)
+    ✔ keeps the refund available even if execute() is called again
+
+  🚩 Challenge: 📣 Crowdfunding App
+    CrowdFund
+      Checkpoint 1: 🤝 Contributing 💵
+        ✔ Checkpoint1: balances should go up when you contribute()
+        ✔ Checkpoint1: should emit a Contribution event with contributor + amount
+        ✔ Checkpoint1: should accumulate multiple contributions from the same user
+        ✔ Checkpoint1: should track balances independently per contributor
+        ✔ Checkpoint1: contract ETH balance should increase when someone contributes
+      Checkpoint 2: 📤 Withdrawing Funds
+        ✔ Checkpoint2: withdraw should revert with NotOpenToWithdraw() when withdrawals are not open
+        ✔ Checkpoint2: withdraw should send your full balance and zero-out your recorded balance (40ms)
+        ✔ Checkpoint2: withdrawing twice should not let you withdraw more than you contributed
+      Checkpoint 3: 🔬 State Machine / Timing ⏱
+        ✔ Checkpoint3: execute() should revert with TooEarly() if called before the deadline
+        ✔ Checkpoint3: timeLeft should decrease as time moves forward (until it hits 0)
+        ✔ Checkpoint3: if enough is contributed and time has passed, execute() should complete()
+        ✔ Checkpoint3: if not enough is contributed and time has passed, execute() should enable withdraw
+      Checkpoint 4: 💵 Receive Function / UX 🙎
+        ✔ Checkpoint4: sending ETH directly to the contract should behave like contribute()
+
+
+  15 passing (485ms)
+
+
+15 passing (15 mocha)
+
+╔════════════════════════════════════════════════════════════════════╗
+║                        Gas Usage Statistics                        ║
+╚════════════════════════════════════════════════════════════════════╝
+╔════════════════════════════════════════════════════════════════════╗
+║ contracts/CrowdFund.sol:CrowdFund                                  ║
+╟────────────────┬────────┬─────────┬────────┬────────┬──────────────╢
+║ Function name  │ Min    │ Average │ Median │ Max    │ #calls       ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ balances       │ 23947  │ 23947   │ 23947  │ 23947  │ 11           ║
+║ contribute     │ 37220  │ 53005   │ 54320  │ 54320  │ 13           ║
+║ execute        │ 32962  │ 49938   │ 52862  │ 58143  │ 5            ║
+║ openToWithdraw │ 23439  │ 23439   │ 23439  │ 23439  │ 195          ║
+║ timeLeft       │ 23372  │ 23509   │ 23554  │ 23554  │ 4            ║
+║ withdraw       │ 33171  │ 36931   │ 37871  │ 37871  │ 5            ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ Deployment     │ Min    │ Average │ Median │ Max    │ #deployments ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║                │ 441127 │ 441138  │ 441139 │ 441139 │ 15           ║
+╟────────────────┼────────┼─────────┴────────┴────────┴──────────────╢
+║ Bytecode size  │ 1575   │                                          ║
+╚════════════════╧════════╧══════════════════════════════════════════╝
+╔════════════════════════════════════════════════════════════════════╗
+║ contracts/FundingRecipient.sol:FundingRecipient                    ║
+╟────────────────┬────────┬─────────┬────────┬────────┬──────────────╢
+║ Function name  │ Min    │ Average │ Median │ Max    │ #calls       ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ completed      │ 23360  │ 23360   │ 23360  │ 23360  │ 3            ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ Deployment     │ Min    │ Average │ Median │ Max    │ #deployments ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║                │ 86943  │ 86943   │ 86943  │ 86943  │ 15           ║
+╟────────────────┼────────┼─────────┴────────┴────────┴──────────────╢
+║ Bytecode size  │ 155    │                                          ║
+╚════════════════╧════════╧══════════════════════════════════════════╝
+
+
+
+[exit 0]

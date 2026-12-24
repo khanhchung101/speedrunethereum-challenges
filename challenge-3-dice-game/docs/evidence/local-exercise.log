@@ -1,0 +1,12 @@
+Deployer: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+DiceGame: 0x21dF544947ba3E8b3c32561399E88B52Dc8b2823
+DiceGame funded with 0.05 ETH, prize: 0.0
+RiggedRoll: 0xD8a5a9b31c3C0232E196d518E89Fd8bF83AcAd43
+RiggedRoll funded from local deployer account
+Baseline direct roll sent (nonce 0 -> 1)
+Losing prediction found: 14
+Losing riggedRoll rejected as expected at send time. Return data: 0x9cb39a21000000000000000000000000000000000000000000000000000000000000000e
+Winning prediction found: 4
+Winning riggedRoll mined after nonce 2, gasUsed=59748
+RiggedRoll balance before withdraw: 0.01392
+Withdraw OK, RiggedRoll balance after: 0.0

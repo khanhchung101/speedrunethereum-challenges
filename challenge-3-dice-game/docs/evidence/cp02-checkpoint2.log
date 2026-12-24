@@ -1,0 +1,67 @@
+No contracts to compile
+
+Running Solidity tests
+
+
+Running Mocha tests
+
+
+  🚩 Challenge: 🎲 Dice Game
+    Checkpoint2: 🔑 Rigged Contract
+      ✔ Checkpoint2: Should deploy contracts
+      ✔ Checkpoint2: Should revert if balance is less than 0.002 ethers
+	 💸 Funding RiggedRoll contract
+	 💲 RiggedRoll balance:  0.002
+      ✔ Checkpoint2: Should transfer sufficient eth to RiggedRoll
+	 💸 Funding RiggedRoll contract
+	    Dice Game Roll: 15
+	    Dice Game Roll: 15
+	 🎲 Expect roll to be less than or equal to 5. Dice Game Roll: 5
+	    Rigged Roll prediction: 5
+	    Dice Game Roll: 5
+      ✔ Checkpoint2: Should call diceGame.rollTheDice for a roll <= 5
+	 💸 Funding RiggedRoll contract
+	 🎲 Expect roll to be greater than 5. Dice Game Roll: 10
+	 ◀  Expect riggedRoll to be reverted
+	    Rigged Roll prediction: 10
+      ✔ Checkpoint2: Should not call diceGame.rollTheDice for a roll > 5
+
+
+  5 passing (399ms)
+
+
+5 passing (5 mocha)
+
+╔═══════════════════════════════════════════════════════════════════╗
+║                       Gas Usage Statistics                        ║
+╚═══════════════════════════════════════════════════════════════════╝
+╔═══════════════════════════════════════════════════════════════════╗
+║ contracts/DiceGame.sol:DiceGame                                   ║
+╟───────────────┬────────┬─────────┬────────┬────────┬──────────────╢
+║ Function name │ Min    │ Average │ Median │ Max    │ #calls       ║
+╟───────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ nonce         │ 23345  │ 23345   │ 23345  │ 23345  │ 4            ║
+║ rollTheDice   │ 37148  │ 54248   │ 54248  │ 71348  │ 2            ║
+╟───────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ Deployment    │ Min    │ Average │ Median │ Max    │ #deployments ║
+╟───────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║               │ 316880 │ 316880  │ 316880 │ 316880 │ 5            ║
+╟───────────────┼────────┼─────────┴────────┴────────┴──────────────╢
+║ Bytecode size │ 1190   │                                          ║
+╚═══════════════╧════════╧══════════════════════════════════════════╝
+╔═══════════════════════════════════════════════════════════════════╗
+║ contracts/RiggedRoll.sol:RiggedRoll                               ║
+╟───────────────┬────────┬─────────┬────────┬────────┬──────────────╢
+║ Function name │ Min    │ Average │ Median │ Max    │ #calls       ║
+╟───────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ diceGame      │ 23432  │ 23432   │ 23432  │ 23432  │ 1            ║
+║ riggedRoll    │ 59748  │ 59748   │ 59748  │ 59748  │ 1            ║
+╟───────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ Deployment    │ Min    │ Average │ Median │ Max    │ #deployments ║
+╟───────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║               │ 464834 │ 464844  │ 464846 │ 464846 │ 5            ║
+╟───────────────┼────────┼─────────┴────────┴────────┴──────────────╢
+║ Bytecode size │ 1672   │                                          ║
+╚═══════════════╧════════╧══════════════════════════════════════════╝
+
+

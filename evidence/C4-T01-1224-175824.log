@@ -1,0 +1,77 @@
+$ timeout 200 yarn test
+(cwd: challenge-4-dex)
+
+No contracts to compile
+
+Running Solidity tests
+
+
+Running Mocha tests
+
+
+  🚩 Challenge: ⚖️ 🪙 DEX
+    Checkpoint2: ⚖️ Reserves + init() + getLiquidity()
+      ✔ Checkpoint2: totalLiquidity starts at 0 and init sets it to msg.value
+      ✔ Checkpoint2: init reverts on second call with DexAlreadyInitialized
+      ✔ Checkpoint2: getLiquidity returns the LP balance for an address
+    Checkpoint3: 🤑 price()
+      ✔ Checkpoint3: calculates price correctly (includes 0.3% fee)
+    Checkpoint4: 🤝 Trading (ethToToken + tokenToEth)
+      ✔ Checkpoint4: ethToToken reverts on 0 ETH with InvalidEthAmount
+      ✔ Checkpoint4: ethToToken emits EthToTokenSwap and transfers tokens
+      ✔ Checkpoint4: tokenToEth reverts on 0 tokens with InvalidTokenAmount
+      ✔ Checkpoint4: tokenToEth emits TokenToEthSwap and transfers ETH out
+    Checkpoint5: 🌊 Liquidity (deposit + withdraw)
+      ✔ Checkpoint5: deposit reverts on 0 ETH with InvalidEthAmount
+      ✔ Checkpoint5: deposit increases totalLiquidity and emits LiquidityProvided
+      ✔ Checkpoint5: withdraw reverts if sender lacks liquidity (InsufficientLiquidity)
+      ✔ Checkpoint5: withdraw emits LiquidityRemoved and decreases totalLiquidity
+
+
+  12 passing (336ms)
+
+
+12 passing (12 mocha)
+
+╔════════════════════════════════════════════════════════════════════╗
+║                        Gas Usage Statistics                        ║
+╚════════════════════════════════════════════════════════════════════╝
+╔════════════════════════════════════════════════════════════════════╗
+║ contracts/Balloons.sol:Balloons                                    ║
+╟────────────────┬────────┬─────────┬────────┬────────┬──────────────╢
+║ Function name  │ Min    │ Average │ Median │ Max    │ #calls       ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ approve        │ 29267  │ 45060   │ 46379  │ 46379  │ 13           ║
+║ balanceOf      │ 23979  │ 23987   │ 23991  │ 23991  │ 3            ║
+║ transfer       │ 51602  │ 51608   │ 51608  │ 51614  │ 18           ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ Deployment     │ Min    │ Average │ Median │ Max    │ #deployments ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║                │ 544588 │ 544588  │ 544588 │ 544588 │ 12           ║
+╟────────────────┼────────┼─────────┴────────┴────────┴──────────────╢
+║ Bytecode size  │ 1785   │                                          ║
+╚════════════════╧════════╧══════════════════════════════════════════╝
+╔════════════════════════════════════════════════════════════════════╗
+║ contracts/DEX.sol:DEX                                              ║
+╟────────────────┬────────┬─────────┬────────┬────────┬──────────────╢
+║ Function name  │ Min    │ Average │ Median │ Max    │ #calls       ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ deposit        │ 75806  │ 75806   │ 75806  │ 75806  │ 1            ║
+║ ethToToken     │ 40270  │ 40270   │ 40270  │ 40270  │ 1            ║
+║ getLiquidity   │ 23920  │ 23920   │ 23920  │ 23920  │ 3            ║
+║ init           │ 104501 │ 104501  │ 104501 │ 104501 │ 11           ║
+║ price          │ 22660  │ 22660   │ 22660  │ 22660  │ 3            ║
+║ tokenToEth     │ 50534  │ 50534   │ 50534  │ 50534  │ 1            ║
+║ totalLiquidity │ 23347  │ 23347   │ 23347  │ 23347  │ 6            ║
+║ withdraw       │ 58079  │ 58079   │ 58079  │ 58079  │ 1            ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║ Deployment     │ Min    │ Average │ Median │ Max    │ #deployments ║
+╟────────────────┼────────┼─────────┼────────┼────────┼──────────────╢
+║                │ 861152 │ 861163  │ 861164 │ 861164 │ 12           ║
+╟────────────────┼────────┼─────────┴────────┴────────┴──────────────╢
+║ Bytecode size  │ 3741   │                                          ║
+╚════════════════╧════════╧══════════════════════════════════════════╝
+
+
+
+[exit 0]

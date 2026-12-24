@@ -1,0 +1,144 @@
+$ timeout 90 yarn deploy
+(cwd: challenge-5-oracles)
+
+No contracts to compile
+◇ injected env (0) from .env
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-5-oracles/packages/hardhat/deploy/00_deploy_whitelist.ts
+Deploying WhitelistOracle contract...
+  - Deploying WhitelistOracle  with tx:
+      0x360d063e4ecf9101b08805e812c0f964bf86bdb1ef6d035ec2e2bc4296af2d78
+      (type 0x2, maxFeePerGas: 1045927884, maxPriorityFeePerGas: 1000000000)
+    => 0xb7f8bc63bbcad18155201308c8f3540b07f84f5e
+Creating SimpleOracle instances through WhitelistOracle...
+Creating SimpleOracle 1/10 with owner: 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266
+  - Broadcasting tx:
+      0xc874c6ef9717b083d19f84d2a7e53f70e62ca9b7ba4940f5d7697a59c6cc9b3d
+      (type 0x2, maxFeePerGas: 1040336814, maxPriorityFeePerGas: 1000000000)
+Creating SimpleOracle 2/10 with owner: 0x70997970c51812dc3a010c7d01b50e0d17dc79c8
+  - Broadcasting tx:
+      0xe26270f00befae53319864fb1e8c8d39305c1153b882561c06cd613f5a98dad9
+      (type 0x2, maxFeePerGas: 1035327138, maxPriorityFeePerGas: 1000000000)
+Creating SimpleOracle 3/10 with owner: 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc
+  - Broadcasting tx:
+      0xbfd745efbcc4c8ad415fa917592e823abcd632795bdc906aaf1831ac67583e68
+      (type 0x2, maxFeePerGas: 1030937128, maxPriorityFeePerGas: 1000000000)
+Creating SimpleOracle 4/10 with owner: 0x90f79bf6eb2c4f870365e785982e1f101e93b906
+  - Broadcasting tx:
+      0x461090cdeac5ffe00be9494e7df0d2b7ac22849eb631e3caf8cbb125bf795b11
+      (type 0x2, maxFeePerGas: 1027092652, maxPriorityFeePerGas: 1000000000)
+Creating SimpleOracle 5/10 with owner: 0x15d34aaf54267db7d7c367839aaf71a00a2c6a65
+  - Broadcasting tx:
+      0x3f0156372655f781fc6b3827f225fd5102cc8f6a4e236aba345d4822f9e094a6
+      (type 0x2, maxFeePerGas: 1023725920, maxPriorityFeePerGas: 1000000000)
+Creating SimpleOracle 6/10 with owner: 0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc
+  - Broadcasting tx:
+      0x947a3d64a10dc9e7f1b2e3ab93f45d0db5318b93c7ac02f497fffa44b4371b74
+      (type 0x2, maxFeePerGas: 1020777563, maxPriorityFeePerGas: 1000000000)
+Creating SimpleOracle 7/10 with owner: 0x976ea74026e726554db657fa54763abd0c3a0aa9
+  - Broadcasting tx:
+      0x0000f0cc8764e64c630be6b60d95bafc43d5290d1f6623ab2382abecbbc7530a
+      (type 0x2, maxFeePerGas: 1018195590, maxPriorityFeePerGas: 1000000000)
+Creating SimpleOracle 8/10 with owner: 0x14dc79964da2c08b23698b3d3cc7ca32193d9955
+  - Broadcasting tx:
+      0x3f44d6bbd0a4af4708ebca9511370773eacf9763234fb14080dd6b0f5944305a
+      (type 0x2, maxFeePerGas: 1015934473, maxPriorityFeePerGas: 1000000000)
+Creating SimpleOracle 9/10 with owner: 0x23618e81e3f5cdf7f54c3d65f7fbc0abf5b21e8f
+  - Broadcasting tx:
+      0xa32578616062ffbd910a98922d71049263b1db3f7a6b5f301b0440905328ae1e
+      (type 0x2, maxFeePerGas: 1013954338, maxPriorityFeePerGas: 1000000000)
+Creating SimpleOracle 10/10 with owner: 0xa0ee7a142d267c1f36714e4a8f75612f20a79720
+  - Broadcasting tx:
+      0xfb7be82237d77c5578885cb1e02d30b8389eeb4494b8cdbd9ab9b97902ce8521
+      (type 0x2, maxFeePerGas: 1012220270, maxPriorityFeePerGas: 1000000000)
+✅ Created SimpleOracle at: 0x8dAF17A20c9DBA35f005b6324F493785D239719d
+✅ Created SimpleOracle at: 0x3Ca8f9C04c7e3E1624Ac2008F92f6F366A869444
+✅ Created SimpleOracle at: 0x7e2d5FCC5E02cBF2b9f860052C0226104E23F9c7
+✅ Created SimpleOracle at: 0x35dd738E306d32f2709824B6f744f188DA01D3C5
+✅ Created SimpleOracle at: 0xD316991A0B2014DCf954bB02150Df6261661be2E
+✅ Created SimpleOracle at: 0xCdF0E532AB8eb9a12da5Cae3B6aE5370fAACD028
+✅ Created SimpleOracle at: 0x1F191c4166865882B26551fB8618668b7A67d0Fb
+✅ Created SimpleOracle at: 0x13F7816057De7256dAF5028EaF8E79775d3a27A3
+✅ Created SimpleOracle at: 0xfCE86073Faf39A000FadEeFf9a568Af76a36980A
+✅ Created SimpleOracle at: 0xAf52B9043aEd3b1c73b9CEBD1e53d9AF0fCE8794
+Setting initial prices for each SimpleOracle...
+  - Broadcasting tx:
+      0xfd1f8aad7165a2328e11c25cee0ff4746d2f813a4667485307a5948f56002445
+      (type 0x2, maxFeePerGas: 1009363978, maxPriorityFeePerGas: 1000000000)
+Set price for SimpleOracle 1 to: 1567467219730903597056
+  - Broadcasting tx:
+      0x2f2b4b83f895f0fc2a89d408b54c99008cab34c1f0bc0e4a9fee9c5b85a98c24
+      (type 0x2, maxFeePerGas: 1008196086, maxPriorityFeePerGas: 1000000000)
+Set price for SimpleOracle 2 to: 1567467219730903597056
+  - Broadcasting tx:
+      0x0a83284b924c2eb83666a528d8b1ef9740c05b5e754491443813f2bf7249d2a2
+      (type 0x2, maxFeePerGas: 1007173856, maxPriorityFeePerGas: 1000000000)
+Set price for SimpleOracle 3 to: 1567467219730903597056
+  - Broadcasting tx:
+      0x2dce9079edeccdea8189bd9d5ba8b4222190e1cb438c3adae8c68afa22ffb224
+      (type 0x2, maxFeePerGas: 1006279120, maxPriorityFeePerGas: 1000000000)
+Set price for SimpleOracle 4 to: 1567467219730903597056
+  - Broadcasting tx:
+      0x2207750f3e5e5e62740f0249c03fddd0b0de34623e8ef1b86bf1bb11c5344df9
+      (type 0x2, maxFeePerGas: 1005495977, maxPriorityFeePerGas: 1000000000)
+Set price for SimpleOracle 5 to: 1567467219730903597056
+  - Broadcasting tx:
+      0x23af907bbe6cecd6b0e7efd9e02312d9f070d76006e1f831f3eb4c4dc0543b74
+      (type 0x2, maxFeePerGas: 1004810510, maxPriorityFeePerGas: 1000000000)
+Set price for SimpleOracle 6 to: 1567467219730903597056
+  - Broadcasting tx:
+      0x62f6c90d19c7d757011e7f6ee4987d4828fa7d0797b2e7469445d1a5acf38cf9
+      (type 0x2, maxFeePerGas: 1004210535, maxPriorityFeePerGas: 1000000000)
+Set price for SimpleOracle 7 to: 1567467219730903597056
+  - Broadcasting tx:
+      0xb1dee65e8e268fb2e9ce1e1d4ae672867dfdf875b817b166fc20751fab9d3d6e
+      (type 0x2, maxFeePerGas: 1003685391, maxPriorityFeePerGas: 1000000000)
+Set price for SimpleOracle 8 to: 1567467219730903597056
+  - Broadcasting tx:
+      0x093996914bfe615465d8959340083c79c1c7773e61b7ce6189cb48892a2bad4b
+      (type 0x2, maxFeePerGas: 1003225742, maxPriorityFeePerGas: 1000000000)
+Set price for SimpleOracle 9 to: 1567467219730903597056
+  - Broadcasting tx:
+      0x4ba4ee03ff3cb493501921a7cd3f0057721899d0f56e2572aa2d4446c018fb7d
+      (type 0x2, maxFeePerGas: 1002823423, maxPriorityFeePerGas: 1000000000)
+Set price for SimpleOracle 10 to: 1567467219730903597056
+Calculating initial median price...
+Initial median price: 1567467219730903597056
+WhitelistOracle contract deployed and configured successfully!
+
+
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-5-oracles/packages/hardhat/deploy/01_deploy_staking.ts
+Deploying ORA token...
+  - Deploying ORA  with tx:
+      0xc7b90573372d8d2f43622333d0bbd52da6206eaeea0ce11294335714156cfb8c
+      (type 0x2, maxFeePerGas: 1002471280, maxPriorityFeePerGas: 1000000000)
+    => 0x322813fd9a801c5507c9de605d63cea4f2ce6c44
+Deploying StakingOracle (wired to ORA)...
+  - Deploying StakingOracle  with tx:
+      0x8f47f320cbd2c0e7a974d2d40a26c03ab357773840f48e8f9a9f2935ebb113ee
+      (type 0x2, maxFeePerGas: 1002170325, maxPriorityFeePerGas: 1000000000)
+    => 0xa85233c63b9ee964add6f2cffe00fd84eb32338f
+StakingOracle deployed at: 0xa85233c63b9ee964add6f2cffe00fd84eb32338f
+Transferring ORA ownership to StakingOracle...
+  - Broadcasting tx:
+      0xf84fb1464ef19e2849468dc88f9d68295557e0cc570015f78fc066cce26dd380
+      (type 0x2, maxFeePerGas: 1001912008, maxPriorityFeePerGas: 1000000000)
+ORA deployed at: 0x322813fd9a801c5507c9de605d63cea4f2ce6c44
+
+
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-5-oracles/packages/hardhat/deploy/02_deploy_optimistic.ts
+Deploying OptimisticOracle...
+  - Deploying OptimisticOracle  with tx:
+      0xfd2158454ccfcd9a62dfb6514d71ba682f5c21b2b17d14f9281c6eab1a575e2f
+      (type 0x2, maxFeePerGas: 1001673237, maxPriorityFeePerGas: 1000000000)
+    => 0x7a2088a1bfc9d81c55368ae168c2c02570cb814f
+  - Deploying Decider  with tx:
+      0x8854fd7055e8b0af231a335ad7cb543966689768867425a5997e574e7f06644e
+      (type 0x2, maxFeePerGas: 1001473612, maxPriorityFeePerGas: 1000000000)
+    => 0x09635f643e140090a9a8dcd712ed6285858cebef
+OptimisticOracle deployed to: 0x7a2088a1bfc9d81c55368ae168c2c02570cb814f
+Decider deployed to: 0x09635f643e140090a9a8dcd712ed6285858cebef
+
+
+📝 Updated TypeScript contract definition file on ../nextjs/contracts/deployedContracts.ts
+
+[exit 0]

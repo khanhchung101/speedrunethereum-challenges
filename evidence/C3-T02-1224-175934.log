@@ -1,0 +1,34 @@
+$ timeout 90 yarn workspace @se-2/hardhat exec hardhat deploy
+(cwd: challenge-3-dice-game)
+
+
+
+Environment: default 
+ 	 Chain: Anvil 
+ 	 Tags: 
+An unexpected error occurred:
+
+Error: Cannot ask for confirmation: stdin is not a terminal, so there is nobody to answer.
+The question was:
+gas price is currently in this range:
+slow: 0.000000000800683359 (priority: 0.0000000008)
+average: 0.000000000800683359 (priority: 0.0000000008)
+fast: 0.000000000800683359 (priority: 0.0000000008)
+
+Do you want to proceed (note that gas price can change for each tx)
+
+Re-run with a terminal attached, or run non-interactively with `--skip-prompts`, which skips every confirmation (and forces `--on-unknown-signer throw`).
+    at Object.prompt (/home/chung/Desktop/speedrunethereum-challenges/challenge-3-dice-game/packages/hardhat/node_modules/@rocketh/node/src/environment/prompt.ts:47:11)
+    at Object.executeDeployScriptModules (/home/chung/Desktop/speedrunethereum-challenges/challenge-3-dice-game/packages/hardhat/node_modules/rocketh/src/executor/index.ts:455:40)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async runScriptWithHardhat (/home/chung/Desktop/speedrunethereum-challenges/challenge-3-dice-game/packages/hardhat/node_modules/hardhat-deploy/src/tasks/deploy.ts:84:2)
+    at async next (/home/chung/Desktop/speedrunethereum-challenges/challenge-3-dice-game/packages/hardhat/node_modules/hardhat/src/internal/core/tasks/resolved-task.ts:178:16)
+    at async <anonymous> (/home/chung/Desktop/speedrunethereum-challenges/challenge-3-dice-game/packages/hardhat/node_modules/hardhat/src/internal/core/tasks/resolved-task.ts:188:18)
+    at async <anonymous> (/home/chung/Desktop/speedrunethereum-challenges/challenge-3-dice-game/packages/hardhat/hardhat.config.ts:22:7)
+    at async next (/home/chung/Desktop/speedrunethereum-challenges/challenge-3-dice-game/packages/hardhat/node_modules/hardhat/src/internal/core/tasks/resolved-task.ts:184:14)
+    at async ResolvedTask.run (/home/chung/Desktop/speedrunethereum-challenges/challenge-3-dice-game/packages/hardhat/node_modules/hardhat/src/internal/core/tasks/resolved-task.ts:193:12)
+    at async Promise.all (index 0)
+
+If you think this is a bug in Hardhat, please report it here: https://hardhat.org/report-bug
+
+[exit 1]

@@ -1,0 +1,45 @@
+
+/home/chung/Desktop/blockchain-challenge3-dice-game/packages/nextjs/app/dice/page.tsx
+  34:70  warning  `useScaffoldEventHistory` is deprecated. **Recommended only for local (hardhat/anvil) chains and development.**
+It uses getLogs which can overload RPC endpoints (especially on L2s with short block times).
+For production, use an indexer such as ponder.sh or similar to query contract events efficiently.
+
+Reads events from a deployed contract  @typescript-eslint/no-deprecated
+  58:72  warning  `useScaffoldEventHistory` is deprecated. **Recommended only for local (hardhat/anvil) chains and development.**
+It uses getLogs which can overload RPC endpoints (especially on L2s with short block times).
+For production, use an indexer such as ponder.sh or similar to query contract events efficiently.
+
+Reads events from a deployed contract  @typescript-eslint/no-deprecated
+
+✖ 2 problems (0 errors, 2 warnings)
+
+▲ Next.js 16.2.12 (Turbopack)
+
+  Creating an optimized production build ...
+/*! 🌼 daisyUI 5.5.19 */
+✓ Compiled successfully in 7.5s
+  Skipping validation of types
+  Finished TypeScript config validation in 32ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/8) ...
+  Generating static pages using 9 workers (2/8) 
+  Generating static pages using 9 workers (4/8) 
+  Generating static pages using 9 workers (6/8) 
+✓ Generating static pages using 9 workers (8/8) in 545ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /blockexplorer
+├ ● /blockexplorer/address/[address]
+│ └ /blockexplorer/address/0x0000000000000000000000000000000000000000
+├ ● /blockexplorer/transaction/[txHash]
+│ └ /blockexplorer/transaction/0x0000000000000000000000000000000000000000
+├ ○ /debug
+└ ○ /dice
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+

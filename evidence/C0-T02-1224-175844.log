@@ -1,0 +1,14 @@
+$ timeout 90 yarn deploy
+(cwd: challenge-0-tokenization)
+
+No contracts to compile
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-0-tokenization/packages/hardhat/deploy/01_deploy_your_collectible.ts
+  - Deploying YourCollectible  with tx:
+      0xc0bb38c60b335fcb1d48113063cd93c499606f4a563ccf6aa735fe5cf7f54327
+      (type 0x2, maxFeePerGas: 1847869873, maxPriorityFeePerGas: 1000000000)
+    => 0x5fbdb2315678afecb367f032d93f642f64180aa3
+
+
+📝 Updated TypeScript contract definition file on ../nextjs/contracts/deployedContracts.ts
+
+[exit 0]

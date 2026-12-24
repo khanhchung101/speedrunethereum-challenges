@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+# Verify the exact staged ledger when staged, otherwise validate worktree ledger.
+if git diff --cached --name-only -- PLAN.md | grep -qx 'PLAN.md'; then
+  python3 scripts/trace.py verify --staged
+else
+  python3 scripts/trace.py verify
+fi

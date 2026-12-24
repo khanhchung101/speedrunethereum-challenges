@@ -1,0 +1,4 @@
+Sepolia on-chain verification (eth_getCode via public Alchemy endpoint), 2026-10-14:
+- DiceGame 0xb7f699320bf49e6329857d9d16b9e0a5436e394f -> bytecode present (0x6080604052...)
+- RiggedRoll 0x3dae356a7437589d92b6f96613ceeba613591cd8 -> bytecode present (0x6080604052...)
+Deployed by user at ~14:23-14:24 (local artifacts); agent did not run the deploy.

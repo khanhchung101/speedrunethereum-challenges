@@ -1,0 +1,26 @@
+$ timeout 60 yarn workspace @se-2/hardhat exec hardhat deploy --skip-prompts
+(cwd: challenge-3-dice-game)
+
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-3-dice-game/packages/hardhat/deploy/00_deploy_diceGame.ts
+  - Deploying DiceGame  with tx:
+      0x7313f50ffdb8fdefbeda5ebfc4c0c9e0c6a20008ddecaf852a360e1e1201bb6b
+      (type 0x2, maxFeePerGas: 1968994140, maxPriorityFeePerGas: 1000000000)
+    => 0x5fbdb2315678afecb367f032d93f642f64180aa3
+  - Broadcasting tx:
+      0x4b99ae2b982f69623224ab46f71ddadfe6af205fd4d07ffe8b2db3b83cc09a61
+      (type 0x2, maxFeePerGas: 1849149219, maxPriorityFeePerGas: 1000000000)
+Deployed Dice Game Contract Address 0x5fbdb2315678afecb367f032d93f642f64180aa3
+Deployed Dice Game Contract Balance 0.05
+
+
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-3-dice-game/packages/hardhat/deploy/01_deploy_riggedRoll.ts
+  - Deploying RiggedRoll  with tx:
+      0xbb644d75e80377b41ee19b5154f3a93e22253fa6f3055b27d3e588694a9db330
+      (type 0x2, maxFeePerGas: 1743080062, maxPriorityFeePerGas: 1000000000)
+    => 0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0
+Deployed RiggedRoll Contract Address 0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0
+
+
+📝 Updated TypeScript contract definition file on ../nextjs/contracts/deployedContracts.ts
+
+[exit 0]
