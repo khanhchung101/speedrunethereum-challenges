@@ -427,3 +427,18 @@ Danh sách việc ở phần trên, nhật ký nối tiếp ở phần dưới. 
 - Time: 2026-12-30T20:44:21+07:00
 - Summary: Oracles ACCEPTED trên trang portfolio công khai ngày 30/12/2026
 - Evidence: evidence/portfolio-20261230.png
+
+### Step 0060 | R-T01 | DONE | Báo cáo cá nhân
+
+- Time: 2026-12-30T20:48:04+07:00
+- Summary: 23120282.pdf, 4 trang: link repo, link portfolio, ảnh ACCEPTED, 14 contract, 130/130 test chính thức
+
+### Step 0061 | R-T02 | DONE | Tải lên Drive
+
+- Time: 2026-12-30T20:48:04+07:00
+- Summary: 23120282.pdf đã nằm trong thư mục Lab03-Report-Individual
+
+### Step 0062 | P-T02 | NOTE | Repo chuyển sang public
+
+- Time: 2026-12-30T20:48:04+07:00
+- Summary: Đã quét toàn bộ lịch sử, không có khóa bí mật; mở được khi không đăng nhập
