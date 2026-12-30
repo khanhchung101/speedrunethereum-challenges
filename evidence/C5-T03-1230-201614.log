@@ -1,0 +1,50 @@
+$ timeout 150 yarn deploy --network sepolia --skip-prompts
+(cwd: challenge-5-oracles)
+
+No contracts to compile
+◇ injected env (0) from .env
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-5-oracles/packages/hardhat/deploy/00_deploy_whitelist.ts
+Deploying WhitelistOracle contract...
+  - Deploying WhitelistOracle  with tx:
+      0xa1cfcd219f4dd3c1b9445de1b983c9cbd2879acfaefe3ff99c543cabbc10de32
+      (type 0x2, maxFeePerGas: 50035670, maxPriorityFeePerGas: 49850701)
+    => 0x6064ae07a479616033d61acdbb1d376d498fd6f8
+WhitelistOracle contract deployed and configured successfully!
+
+
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-5-oracles/packages/hardhat/deploy/01_deploy_staking.ts
+Deploying ORA token...
+  - Deploying ORA  with tx:
+      0x55c8ebc01fa4b87f0f99ac590c259eaca89bf9f264efb268305a7aa2ea462609
+      (type 0x2, maxFeePerGas: 50036031, maxPriorityFeePerGas: 49850701)
+    => 0x9b2e38023e67b56d0692a7cf4b373e9e918de20e
+Deploying StakingOracle (wired to ORA)...
+  - Deploying StakingOracle  with tx:
+      0x2b2deb9ad943750842ae59d2e8ca4ecd7d2648de00425f4bd1dd33ce0435fbca
+      (type 0x2, maxFeePerGas: 10198024, maxPriorityFeePerGas: 10000000)
+    => 0xe69c676b1accf4f7b70038fab27ad5e52ca745b0
+StakingOracle deployed at: 0xe69c676b1accf4f7b70038fab27ad5e52ca745b0
+Transferring ORA ownership to StakingOracle...
+  - Broadcasting tx:
+      0xbca62ae3d6407683687604b7235c15296dfc607805bf8b19aa43e7d9b0315a67
+      (type 0x2, maxFeePerGas: 50033630, maxPriorityFeePerGas: 49843536)
+ORA deployed at: 0x9b2e38023e67b56d0692a7cf4b373e9e918de20e
+
+
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-5-oracles/packages/hardhat/deploy/02_deploy_optimistic.ts
+Deploying OptimisticOracle...
+  - Deploying OptimisticOracle  with tx:
+      0x5bcf9b49fd091fb7591e550d1148ea5681326662ff2b094a4a736c03f6f8876d
+      (type 0x2, maxFeePerGas: 1195148, maxPriorityFeePerGas: 1000004)
+    => 0x12bdad07122a74a5672b2cc18a2ef51d7b776d8b
+  - Deploying Decider  with tx:
+      0xc273e7236f43b9918c60cd31df6053e0ecb680f3a9bfece54ff23747e3824472
+      (type 0x2, maxFeePerGas: 50041157, maxPriorityFeePerGas: 49845812)
+    => 0x2b473c797bdfe42388ead4618f0d5f68486c2825
+OptimisticOracle deployed to: 0x12bdad07122a74a5672b2cc18a2ef51d7b776d8b
+Decider deployed to: 0x2b473c797bdfe42388ead4618f0d5f68486c2825
+
+
+📝 Updated TypeScript contract definition file on ../nextjs/contracts/deployedContracts.ts
+
+[exit 0]

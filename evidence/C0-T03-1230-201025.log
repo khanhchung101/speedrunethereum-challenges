@@ -1,0 +1,14 @@
+$ yarn deploy --network sepolia --skip-prompts
+(cwd: challenge-0-tokenization)
+
+No contracts to compile
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-0-tokenization/packages/hardhat/deploy/01_deploy_your_collectible.ts
+  - Deploying YourCollectible  with tx:
+      0x6dd2fb365c1559df43d7ad95544b440e3828d38301f2f206954a6a460b8140d3
+      (type 0x2, maxFeePerGas: 50036804, maxPriorityFeePerGas: 49876699)
+    => 0xa92973264306e0e68fbe156cd31cd0399f42322a
+
+
+📝 Updated TypeScript contract definition file on ../nextjs/contracts/deployedContracts.ts
+
+[exit 0]

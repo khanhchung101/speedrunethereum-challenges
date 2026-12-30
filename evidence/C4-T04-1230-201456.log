@@ -1,0 +1,7 @@
+$ python3 scripts/check_verified.py challenge-4-dex
+(cwd: .)
+
+Balloons               0xa7b13a0faf58946cd50928ffdfc6f1f06c8a3b46 verified as Balloons
+DEX                    0x2afbb2cb55198e19200efbf36cca56f902b59c5f verified as DEX
+
+[exit 0]

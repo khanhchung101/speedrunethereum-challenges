@@ -1,0 +1,27 @@
+$ timeout 150 yarn deploy --network sepolia --skip-prompts
+(cwd: challenge-2-token-vendor)
+
+No contracts to compile
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-2-token-vendor/packages/hardhat/deploy/00_deploy_your_token.ts
+  - Deploying YourToken  with tx:
+      0x9519ed832a86cdaa7d361f2846bc30027079bcb038fd049a944ea1bd3b4a42f7
+      (type 0x2, maxFeePerGas: 50044973, maxPriorityFeePerGas: 49872862)
+    => 0xb3fe526ad503f1af44ab4800f908629fa58a8e54
+
+
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-2-token-vendor/packages/hardhat/deploy/01_deploy_vendor.ts
+  - Deploying Vendor  with tx:
+      0x6fb294072c24b5867cc899f98f02b61e9ff8297ed41f719e4cad830390af887b
+      (type 0x2, maxFeePerGas: 50031276, maxPriorityFeePerGas: 49864011)
+    => 0x011947bcb52ab18bfb0252c72aac443945c0f6b3
+  - Broadcasting tx:
+      0x7f315c61783cb067395fb1be4f96651493bcd218ed0f162d4e67df81eed62492
+      (type 0x2, maxFeePerGas: 50032658, maxPriorityFeePerGas: 49864011)
+  - Broadcasting tx:
+      0x5ff18f86f44a431e553b8c67bf1d7c4483b60f71be674deedd00849625a57c4f
+      (type 0x2, maxFeePerGas: 50040365, maxPriorityFeePerGas: 49866748)
+
+
+📝 Updated TypeScript contract definition file on ../nextjs/contracts/deployedContracts.ts
+
+[exit 0]

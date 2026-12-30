@@ -1,0 +1,21 @@
+$ timeout 150 yarn deploy --network sepolia --skip-prompts
+(cwd: challenge-1-crowdfunding)
+
+No contracts to compile
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-1-crowdfunding/packages/hardhat/deploy/00_deploy_funding_recipient.ts
+  - Deploying FundingRecipient  with tx:
+      0xa286dca1579313927a6d362b921efb89dc4058f61b93178c957cfb1c6c12cb14
+      (type 0x2, maxFeePerGas: 50034428, maxPriorityFeePerGas: 49875553)
+    => 0xfd1d42e861112540eabccd724403b663e9671910
+
+
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-1-crowdfunding/packages/hardhat/deploy/01_deploy_crowdfund.ts
+  - Deploying CrowdFund  with tx:
+      0x940fafaa56180a849bac845d86a8017e547b31a212295600e65eb6e6317498bf
+      (type 0x2, maxFeePerGas: 50035378, maxPriorityFeePerGas: 49874469)
+    => 0x33fa4dfa10ff39fa40eb23743e027aae35476b71
+
+
+📝 Updated TypeScript contract definition file on ../nextjs/contracts/deployedContracts.ts
+
+[exit 0]

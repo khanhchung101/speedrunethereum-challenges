@@ -1,0 +1,6 @@
+$ python3 scripts/check_verified.py challenge-0-tokenization
+(cwd: .)
+
+YourCollectible        0xa92973264306e0e68fbe156cd31cd0399f42322a verified as YourCollectible
+
+[exit 0]

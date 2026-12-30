@@ -1,0 +1,9 @@
+$ timeout 120 yarn verify --network sepolia
+(cwd: challenge-4-dex)
+
+already verified: Balloons (0xa7b13a0faf58946cd50928ffdfc6f1f06c8a3b46), skipping.
+verifying DEX (0x2afbb2cb55198e19200efbf36cca56f902b59c5f) ...
+waiting for result...
+ => contract DEX is now verified
+
+[exit 0]

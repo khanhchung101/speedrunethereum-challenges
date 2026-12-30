@@ -1,0 +1,10 @@
+$ python3 scripts/check_verified.py challenge-5-oracles
+(cwd: .)
+
+Decider                0x2b473c797bdfe42388ead4618f0d5f68486c2825 verified as Decider
+ORA                    0x9b2e38023e67b56d0692a7cf4b373e9e918de20e verified as ORA
+OptimisticOracle       0x12bdad07122a74a5672b2cc18a2ef51d7b776d8b verified as OptimisticOracle
+StakingOracle          0xe69c676b1accf4f7b70038fab27ad5e52ca745b0 verified as StakingOracle
+WhitelistOracle        0x6064ae07a479616033d61acdbb1d376d498fd6f8 verified as WhitelistOracle
+
+[exit 0]

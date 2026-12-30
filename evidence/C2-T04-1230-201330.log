@@ -1,0 +1,9 @@
+$ timeout 120 yarn verify --network sepolia
+(cwd: challenge-2-token-vendor)
+
+verifying Vendor (0x011947bcb52ab18bfb0252c72aac443945c0f6b3) ...
+waiting for result...
+ => contract Vendor is now verified
+already verified: YourToken (0xb3fe526ad503f1af44ab4800f908629fa58a8e54), skipping.
+
+[exit 0]

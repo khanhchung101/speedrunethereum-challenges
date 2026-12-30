@@ -1,0 +1,7 @@
+$ python3 scripts/check_verified.py challenge-1-crowdfunding
+(cwd: .)
+
+CrowdFund              0x33fa4dfa10ff39fa40eb23743e027aae35476b71 verified as CrowdFund
+FundingRecipient       0xfd1d42e861112540eabccd724403b663e9671910 verified as FundingRecipient
+
+[exit 0]

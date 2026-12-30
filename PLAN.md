@@ -228,3 +228,202 @@ Danh sách việc ở phần trên, nhật ký nối tiếp ở phần dưới. 
 - Time: 2026-12-24T18:10:08+07:00
 - Summary: Số dư vẫn bằng 0. Đã có scripts/sepolia.sh để deploy, verify và kiểm tra API ngay khi có tiền.
 - Next: Nạp 0,05 Sepolia ETH vào 0xbbc38609EC3F9e6495De18B4aAdD78dE26dCB70E
+
+### Step 0028 | C3-T06 | NOTE | Người dùng báo challenge 3 được chấp nhận
+
+- Time: 2026-12-30T19:59:33+07:00
+- Summary: Người dùng báo ngày 30/12/2026 rằng speedrunethereum.com đã accept challenge 3. Chưa có ảnh nên chưa ghi DONE.
+- Next: Người dùng gửi ảnh portfolio
+
+### Step 0029 | C3-T06 | NOTE | Xác nhận qua trang portfolio công khai
+
+- Time: 2026-12-30T20:02:40+07:00
+- Summary: https://speedrunethereum.com/builders/0x9EFf5aFeeD5B64653C0d2ec94016E94b5e6d00bf hiện Dice Game ACCEPTED ngày 30/12/2026. Vẫn cần ảnh cho báo cáo.
+- Next: Người dùng gửi ảnh portfolio
+
+### Step 0030 | C0-T03 | DONE | Deploy Sepolia
+
+- Time: 2026-12-30T20:10:25+07:00
+- Command: `yarn deploy --network sepolia --skip-prompts` in `challenge-0-tokenization`
+- Result: exit 0 after 13s
+- Evidence: `evidence/C0-T03-1230-201025.log`
+
+### Step 0031 | C0-T04 | DONE | Gửi mã nguồn lên Etherscan
+
+- Time: 2026-12-30T20:11:18+07:00
+- Command: `yarn verify --network sepolia` in `challenge-0-tokenization`
+- Result: exit 0 after 53s
+- Evidence: `evidence/C0-T04-1230-201118.log`
+
+### Step 0032 | C0-T04 | DONE | Kiểm tra verify qua API Etherscan
+
+- Time: 2026-12-30T20:11:26+07:00
+- Command: `python3 scripts/check_verified.py challenge-0-tokenization` in `.`
+- Result: exit 0 after 8s
+- Evidence: `evidence/C0-T04-1230-201126.log`
+
+### Step 0033 | C1-T03 | DONE | Deploy Sepolia
+
+- Time: 2026-12-30T20:12:26+07:00
+- Command: `timeout 150 yarn deploy --network sepolia --skip-prompts` in `challenge-1-crowdfunding`
+- Result: exit 0 after 43s
+- Evidence: `evidence/C1-T03-1230-201226.log`
+
+### Step 0034 | C1-T04 | DONE | Gửi mã nguồn lên Etherscan
+
+- Time: 2026-12-30T20:12:43+07:00
+- Command: `timeout 120 yarn verify --network sepolia` in `challenge-1-crowdfunding`
+- Result: exit 0 after 17s
+- Evidence: `evidence/C1-T04-1230-201243.log`
+
+### Step 0035 | C1-T04 | DONE | Kiểm tra verify qua API Etherscan
+
+- Time: 2026-12-30T20:12:46+07:00
+- Command: `python3 scripts/check_verified.py challenge-1-crowdfunding` in `.`
+- Result: exit 0 after 2s
+- Evidence: `evidence/C1-T04-1230-201246.log`
+
+### Step 0036 | C2-T03 | DONE | Deploy Sepolia
+
+- Time: 2026-12-30T20:13:13+07:00
+- Command: `timeout 150 yarn deploy --network sepolia --skip-prompts` in `challenge-2-token-vendor`
+- Result: exit 0 after 46s
+- Evidence: `evidence/C2-T03-1230-201313.log`
+
+### Step 0037 | C2-T04 | DONE | Gửi mã nguồn lên Etherscan
+
+- Time: 2026-12-30T20:13:30+07:00
+- Command: `timeout 120 yarn verify --network sepolia` in `challenge-2-token-vendor`
+- Result: exit 0 after 17s
+- Evidence: `evidence/C2-T04-1230-201330.log`
+
+### Step 0038 | C2-T04 | DONE | Kiểm tra verify qua API Etherscan
+
+- Time: 2026-12-30T20:13:32+07:00
+- Command: `python3 scripts/check_verified.py challenge-2-token-vendor` in `.`
+- Result: exit 0 after 2s
+- Evidence: `evidence/C2-T04-1230-201332.log`
+
+### Step 0039 | C4-T03 | DONE | Deploy Sepolia
+
+- Time: 2026-12-30T20:14:37+07:00
+- Command: `timeout 150 yarn deploy --network sepolia --skip-prompts` in `challenge-4-dex`
+- Result: exit 0 after 84s
+- Evidence: `evidence/C4-T03-1230-201437.log`
+
+### Step 0040 | C4-T04 | DONE | Gửi mã nguồn lên Etherscan
+
+- Time: 2026-12-30T20:14:53+07:00
+- Command: `timeout 120 yarn verify --network sepolia` in `challenge-4-dex`
+- Result: exit 0 after 16s
+- Evidence: `evidence/C4-T04-1230-201453.log`
+
+### Step 0041 | C4-T04 | DONE | Kiểm tra verify qua API Etherscan
+
+- Time: 2026-12-30T20:14:56+07:00
+- Command: `python3 scripts/check_verified.py challenge-4-dex` in `.`
+- Result: exit 0 after 2s
+- Evidence: `evidence/C4-T04-1230-201456.log`
+
+### Step 0042 | C5-T03 | DONE | Deploy Sepolia
+
+- Time: 2026-12-30T20:16:14+07:00
+- Command: `timeout 150 yarn deploy --network sepolia --skip-prompts` in `challenge-5-oracles`
+- Result: exit 0 after 97s
+- Evidence: `evidence/C5-T03-1230-201614.log`
+
+### Step 0043 | C5-T04 | DONE | Gửi mã nguồn lên Etherscan
+
+- Time: 2026-12-30T20:17:41+07:00
+- Command: `timeout 120 yarn verify --network sepolia` in `challenge-5-oracles`
+- Result: exit 0 after 86s
+- Evidence: `evidence/C5-T04-1230-201741.log`
+
+### Step 0044 | C5-T04 | DONE | Kiểm tra verify qua API Etherscan
+
+- Time: 2026-12-30T20:17:46+07:00
+- Command: `python3 scripts/check_verified.py challenge-5-oracles` in `.`
+- Result: exit 0 after 5s
+- Evidence: `evidence/C5-T04-1230-201746.log`
+
+### Step 0045 | P-T03 | DONE | Ví testnet đã có tiền
+
+- Time: 2026-12-30T20:34:02+07:00
+- Summary: Người dùng chuyển 0,025 Sepolia ETH ngày 30/12/2026; sau 5 lần deploy còn khoảng 0,0178 ETH
+
+### Step 0046 | C0-T05 | DONE | Frontend Vercel
+
+- Time: 2026-12-30T20:34:02+07:00
+- Summary: https://blockchain-challenge0-tokenization.vercel.app trả HTTP 200 ngày 30/12/2026
+
+### Step 0047 | C1-T05 | DONE | Frontend Vercel
+
+- Time: 2026-12-30T20:34:02+07:00
+- Summary: https://blockchain-challenge1-crowdfunding.vercel.app trả HTTP 200 ngày 30/12/2026
+
+### Step 0048 | C2-T05 | DONE | Frontend Vercel
+
+- Time: 2026-12-30T20:34:02+07:00
+- Summary: https://blockchain-challenge2-token-vendor.vercel.app trả HTTP 200 ngày 30/12/2026
+
+### Step 0049 | C4-T05 | DONE | Frontend Vercel
+
+- Time: 2026-12-30T20:34:02+07:00
+- Summary: https://blockchain-challenge4-dex.vercel.app trả HTTP 200 ngày 30/12/2026
+
+### Step 0050 | C5-T05 | DONE | Frontend Vercel
+
+- Time: 2026-12-30T20:34:03+07:00
+- Summary: https://blockchain-challenge5-oracles.vercel.app trả HTTP 200 ngày 30/12/2026
+
+### Step 0051 | C2-T06 | NOTE | Trang portfolio hiện ACCEPTED
+
+- Time: 2026-12-30T20:34:03+07:00
+- Summary: Token Vendor ACCEPTED ngày 30/12/2026, chưa có ảnh
+
+### Step 0052 | C4-T06 | NOTE | Trang portfolio hiện ACCEPTED
+
+- Time: 2026-12-30T20:34:03+07:00
+- Summary: DEX ACCEPTED ngày 30/12/2026, chưa có ảnh
+
+### Step 0053 | C5-T06 | NOTE | Bị REJECTED, lỗi phía máy chấm
+
+- Time: 2026-12-30T20:34:03+07:00
+- Summary: Nộp cách bài DEX 1,5 giây. Máy chấm báo HH700 thiếu artifact DEX của bài 4 (0x2afb...), không chạy test Oracles nào. Khả năng cao do hai bài chấm trùng lúc
+- Next: Người dùng nộp lại bài 5, từng bài một
+
+### Step 0054 | C0-T06 | DONE | Nộp bài, có ảnh
+
+- Time: 2026-12-30T20:44:20+07:00
+- Summary: Tokenization ACCEPTED trên trang portfolio công khai ngày 30/12/2026
+- Evidence: evidence/portfolio-20261230.png
+
+### Step 0055 | C1-T06 | DONE | Nộp bài, có ảnh
+
+- Time: 2026-12-30T20:44:21+07:00
+- Summary: Crowdfunding ACCEPTED trên trang portfolio công khai ngày 30/12/2026
+- Evidence: evidence/portfolio-20261230.png
+
+### Step 0056 | C2-T06 | DONE | Nộp bài, có ảnh
+
+- Time: 2026-12-30T20:44:21+07:00
+- Summary: Token Vendor ACCEPTED trên trang portfolio công khai ngày 30/12/2026
+- Evidence: evidence/portfolio-20261230.png
+
+### Step 0057 | C3-T06 | DONE | Nộp bài, có ảnh
+
+- Time: 2026-12-30T20:44:21+07:00
+- Summary: Dice Game ACCEPTED trên trang portfolio công khai ngày 30/12/2026
+- Evidence: evidence/portfolio-20261230.png
+
+### Step 0058 | C4-T06 | DONE | Nộp bài, có ảnh
+
+- Time: 2026-12-30T20:44:21+07:00
+- Summary: Build a DEX ACCEPTED trên trang portfolio công khai ngày 30/12/2026
+- Evidence: evidence/portfolio-20261230.png
+
+### Step 0059 | C5-T06 | DONE | Nộp bài, có ảnh
+
+- Time: 2026-12-30T20:44:21+07:00
+- Summary: Oracles ACCEPTED trên trang portfolio công khai ngày 30/12/2026
+- Evidence: evidence/portfolio-20261230.png

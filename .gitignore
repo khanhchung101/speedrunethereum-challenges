@@ -6,3 +6,6 @@ node_modules
 .next
 __pycache__
 *.key
+# bản deploy trên chain local, tạo lại bằng yarn deploy
+deployments/default
+deployments/localhost

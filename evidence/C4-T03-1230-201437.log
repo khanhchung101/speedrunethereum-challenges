@@ -1,0 +1,24 @@
+$ timeout 150 yarn deploy --network sepolia --skip-prompts
+(cwd: challenge-4-dex)
+
+No contracts to compile
+- Executing /home/chung/Desktop/speedrunethereum-challenges/challenge-4-dex/packages/hardhat/deploy/00_deploy_dex.ts
+  - Deploying Balloons  with tx:
+      0x53bd01618e8ae717a6f1a941dfdf10d24d50c55a2843cff62ea1a20cc2e7b24f
+      (type 0x2, maxFeePerGas: 50035719, maxPriorityFeePerGas: 49862821)
+    => 0xa7b13a0faf58946cd50928ffdfc6f1f06c8a3b46
+  - Deploying DEX  with tx:
+      0x7969098ae69d8ee601d5aa44cd6e62f6e52aaa5de02a18098a66d9c17bb9effc
+      (type 0x2, maxFeePerGas: 50048341, maxPriorityFeePerGas: 49863389)
+    => 0x2afbb2cb55198e19200efbf36cca56f902b59c5f
+  - Broadcasting tx:
+      0x9f30681a5402737a558942871a39808960d7f505f2c7aaef8a14c15c32b254ee
+      (type 0x2, maxFeePerGas: 50034333, maxPriorityFeePerGas: 49853865)
+  - Broadcasting tx:
+      0x148af852b2d3970cd371bff52771986a308f1cdb0a676aa5b584cb7b833c0003
+      (type 0x2, maxFeePerGas: 50046364, maxPriorityFeePerGas: 49857408)
+
+
+📝 Updated TypeScript contract definition file on ../nextjs/contracts/deployedContracts.ts
+
+[exit 0]
